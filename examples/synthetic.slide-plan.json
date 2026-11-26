@@ -1,0 +1,33 @@
+[
+  { "type": "cover", "data": { "title": "城市步行调查", "subtitle": "合成示例" } },
+  { "type": "contents", "data": { "title": "目录", "items": ["方法", "观察"] } },
+  { "type": "section", "data": { "title": "方法" } },
+  {
+    "type": "content",
+    "data": {
+      "title": "三项现场记录",
+      "items": [
+        { "title": "路段", "text": "按地点记录。" },
+        { "title": "时段", "text": "上午与下午独立记录。" },
+        { "title": "天气", "text": "记录观测时的天气。" }
+      ]
+    }
+  },
+  { "type": "section", "data": { "title": "观察" } },
+  {
+    "type": "content",
+    "data": {
+      "title": "示例记录表",
+      "items": [
+        {
+          "kind": "table",
+          "title": "观察次数",
+          "headers": ["路段", "上午", "下午"],
+          "rows": [["A", "12", "16"], ["B", "8", "10"]]
+        }
+      ]
+    },
+    "notes": "合成数据，用于验证原生表格交付。"
+  },
+  { "type": "end", "data": { "title": "谢谢" } }
+]

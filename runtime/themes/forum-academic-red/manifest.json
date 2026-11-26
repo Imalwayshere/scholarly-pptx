@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "forum-academic-red",
+  "source": "builtin",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "aspectRatio": "16:9"
+  },
+  "tokens": "tokens.json",
+  "layoutFamily": "builtin-constrained-v1",
+  "defaultColor": "red",
+  "name": "通栏色带",
+  "description": "正文标题和编号置于通栏色带中。",
+  "version": "1.1.8+unbranded",
+  "capabilities": [
+    "institutional-report",
+    "reference-fidelity-v2",
+    "combined-title-band",
+    "forum-report-cover",
+    "section-brand-mark"
+  ],
+  "deckStructure": {
+    "standaloneContents": "omit-when-section-navigation"
+  },
+  "colorVariants": {
+    "red": {
+      "label": "红色",
+      "tokens": "tokens.json"
+    },
+    "blue": {
+      "label": "蓝色",
+      "tokens": "tokens-blue.json"
+    },
+    "green": {
+      "label": "绿色",
+      "tokens": "tokens-green.json"
+    },
+    "purple": {
+      "label": "紫色",
+      "tokens": "tokens-purple.json"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "academic-neutral",
+  "name": "简洁学术汇报",
+  "version": "1.0.0",
+  "source": "builtin",
+  "canvas": { "width": 1280, "height": 720, "aspectRatio": "16:9" },
+  "tokens": "tokens.json",
+  "layoutFamily": "builtin-constrained-v1"
+}

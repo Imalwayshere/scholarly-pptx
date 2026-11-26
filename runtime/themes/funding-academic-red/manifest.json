@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "funding-academic-red",
+  "source": "builtin",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "aspectRatio": "16:9"
+  },
+  "tokens": "tokens.json",
+  "layoutFamily": "builtin-constrained-v1",
+  "defaultColor": "red",
+  "name": "横幅封面",
+  "description": "封面用横幅突出主标题，正文标题下方有横线。",
+  "version": "3.1.7+unbranded",
+  "capabilities": [
+    "institutional-report",
+    "reference-fidelity-v2"
+  ],
+  "deckStructure": {
+    "standaloneContents": "omit-when-section-navigation"
+  },
+  "colorVariants": {
+    "red": {
+      "label": "红色",
+      "tokens": "tokens.json"
+    },
+    "blue": {
+      "label": "蓝色",
+      "tokens": "tokens-blue.json"
+    },
+    "green": {
+      "label": "绿色",
+      "tokens": "tokens-green.json"
+    },
+    "purple": {
+      "label": "紫色",
+      "tokens": "tokens-purple.json"
+    }
+  }
+}

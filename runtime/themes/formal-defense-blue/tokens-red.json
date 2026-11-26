@@ -1,0 +1,68 @@
+{
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#FAF3F4",
+    "primary": "#8B0012",
+    "secondary": "#B3263B",
+    "text": "#111827",
+    "mutedText": "#52606D",
+    "inverseText": "#FFFFFF",
+    "rule": "#8B0012"
+  },
+  "typography": {
+    "deckTitle": { "fontFamily": "Microsoft YaHei", "fontSizePt": 44, "bold": true, "color": "#8B0012", "lineHeight": 100 },
+    "deckSubtitle": { "fontFamily": "Microsoft YaHei Light", "fontSizePt": 18, "color": "#111827", "lineHeight": 110 },
+    "slideTitle": { "fontFamily": "Microsoft YaHei", "fontSizePt": 28, "bold": true, "color": "#111827", "lineHeight": 100 },
+    "sectionTitle": { "fontFamily": "Microsoft YaHei", "fontSizePt": 48, "bold": true, "color": "#111827", "lineHeight": 100 },
+    "sectionSubtitle": { "fontFamily": "Microsoft YaHei Light", "fontSizePt": 18, "color": "#52606D", "lineHeight": 110 },
+    "bodyTitle": { "fontFamily": "Microsoft YaHei", "fontSizePt": 24, "bold": true, "color": "#8B0012", "lineHeight": 110 },
+    "body": { "fontFamily": "Microsoft YaHei Light", "fontSizePt": 17, "color": "#1F2937", "lineHeight": 112, "paragraphAfterPt": 4 },
+    "caption": { "fontFamily": "Microsoft YaHei", "fontSizePt": 12, "color": "#52606D", "lineHeight": 110 },
+    "reference": { "fontFamily": "Microsoft YaHei", "fontSizePt": 14, "color": "#1F2937", "lineHeight": 110, "paragraphAfterPt": 2 },
+    "footer": { "fontFamily": "Microsoft YaHei", "fontSizePt": 10, "color": "#52606D", "lineHeight": 100 },
+    "emphasis": { "fontFamily": "Microsoft YaHei", "fontSizePt": 26, "bold": true, "color": "#8B0012", "lineHeight": 100 },
+    "claim": { "fontFamily": "Microsoft YaHei", "fontSizePt": 24, "bold": true, "color": "#8B0012", "lineHeight": 105 },
+    "metricValue": { "fontFamily": "Arial", "fontSizePt": 58, "bold": true, "color": "#8B0012", "lineHeight": 90 },
+    "metricLabel": { "fontFamily": "Microsoft YaHei", "fontSizePt": 18, "bold": true, "color": "#52606D", "lineHeight": 105 },
+    "navigationIndex": { "fontFamily": "Bahnschrift", "fontSizePt": 54, "bold": true, "color": "#111827", "lineHeight": 100 },
+    "sectionIndex": { "fontFamily": "Bahnschrift", "fontSizePt": 138, "bold": true, "color": "#FFFFFF", "lineHeight": 90 },
+    "callout": { "fontFamily": "Microsoft YaHei", "fontSizePt": 24, "bold": true, "color": "#8B0012", "lineHeight": 105 },
+    "quote": { "fontFamily": "Microsoft YaHei", "fontSizePt": 24, "color": "#1F2937", "lineHeight": 115 },
+    "limitation": { "fontFamily": "Microsoft YaHei", "fontSizePt": 18, "bold": true, "color": "#52606D", "lineHeight": 110 }
+  },
+  "geometry": {
+    "outerMarginX": 72,
+    "outerMarginTop": 32,
+    "outerMarginBottom": 42,
+    "titleZone": { "x": 104, "y": 32, "w": 1104, "h": 52 },
+    "titleRuleGap": 4,
+    "titleToContentGap": 28,
+    "contentBottomY": 672,
+    "gutter": 32,
+    "gridSize": 4,
+    "safeArea": { "x": 0, "y": 0, "w": 1280, "h": 700 }
+  },
+  "media": {
+    "defaultFit": "contain",
+    "captionGap": 12,
+    "borderWidthPt": 0.5,
+    "borderColor": "#E3C7CC",
+    "readability": {
+      "wideRatio": 2.4,
+      "minPrimaryDisplayedHeight": 220,
+      "minGridDisplayedHeight": 160,
+      "minFrameUtilization": 0.42
+    }
+  },
+  "decorations": {
+    "enabled": true,
+    "contentMaxShapes": 16,
+    "specialMaxShapes": 24,
+    "cover": { "color": "#8B0012", "size": 168 },
+    "section": { "color": "#8B0012", "size": 216 },
+    "content": { "color": "#8B0012", "size": 8 },
+    "list": { "color": "#8B0012", "size": 10 },
+    "figure": { "color": "#E3C7CC", "size": 8 },
+    "end": { "color": "#8B0012", "size": 136 }
+  }
+}

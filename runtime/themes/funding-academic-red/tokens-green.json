@@ -1,0 +1,68 @@
+{
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F2F7F5",
+    "primary": "#0E5849",
+    "secondary": "#083F35",
+    "text": "#262626",
+    "mutedText": "#7F7F7F",
+    "inverseText": "#FFFFFF",
+    "rule": "#D4DFDC"
+  },
+  "typography": {
+    "deckTitle": { "fontFamily": "思源宋体 CN Heavy", "fontSizePt": 60, "bold": false, "color": "#FFFFFF", "lineHeight": 100 },
+    "deckSubtitle": { "fontFamily": "思源黑体 CN Bold", "fontSizePt": 20, "color": "#262626", "lineHeight": 108 },
+    "slideTitle": { "fontFamily": "思源黑体 CN Heavy", "fontSizePt": 32, "bold": false, "color": "#0E5849", "lineHeight": 100 },
+    "sectionTitle": { "fontFamily": "思源黑体 CN Heavy", "fontSizePt": 28, "bold": false, "color": "#0E5849", "lineHeight": 100 },
+    "sectionSubtitle": { "fontFamily": "思源黑体 CN", "fontSizePt": 12, "color": "#7F7F7F", "lineHeight": 108 },
+    "bodyTitle": { "fontFamily": "思源黑体 CN Bold", "fontSizePt": 20, "bold": false, "color": "#0E5849", "lineHeight": 108 },
+    "body": { "fontFamily": "思源黑体 CN", "fontSizePt": 17, "color": "#262626", "lineHeight": 112, "paragraphAfterPt": 4 },
+    "caption": { "fontFamily": "思源黑体 CN", "fontSizePt": 12, "color": "#7F7F7F", "lineHeight": 108 },
+    "reference": { "fontFamily": "思源黑体 CN", "fontSizePt": 14, "color": "#262626", "lineHeight": 110, "paragraphAfterPt": 2 },
+    "footer": { "fontFamily": "Arial", "fontSizePt": 10, "color": "#6D6670", "lineHeight": 100 },
+    "emphasis": { "fontFamily": "思源宋体 CN Heavy", "fontSizePt": 80, "bold": true, "color": "#0E5849", "lineHeight": 100 },
+    "claim": { "fontFamily": "思源黑体 CN Bold", "fontSizePt": 25, "bold": false, "color": "#0E5849", "lineHeight": 104 },
+    "metricValue": { "fontFamily": "Arial", "fontSizePt": 58, "bold": true, "color": "#0E5849", "lineHeight": 90 },
+    "metricLabel": { "fontFamily": "思源黑体 CN Bold", "fontSizePt": 18, "bold": false, "color": "#7F7F7F", "lineHeight": 104 },
+    "navigationIndex": { "fontFamily": "思源黑体 CN Heavy", "fontSizePt": 20, "bold": false, "color": "#FFFFFF", "lineHeight": 100 },
+    "sectionIndex": { "fontFamily": "Arial Black", "fontSizePt": 20, "bold": true, "color": "#FFFFFF", "lineHeight": 100 },
+    "callout": { "fontFamily": "思源黑体 CN Bold", "fontSizePt": 22, "bold": false, "color": "#0E5849", "lineHeight": 104 },
+    "quote": { "fontFamily": "思源黑体 CN", "fontSizePt": 22, "color": "#262626", "lineHeight": 114 },
+    "limitation": { "fontFamily": "思源黑体 CN Bold", "fontSizePt": 18, "color": "#7F7F7F", "lineHeight": 110 }
+  },
+  "geometry": {
+    "outerMarginX": 52,
+    "outerMarginTop": 12,
+    "outerMarginBottom": 44,
+    "titleZone": { "x": 147, "y": 12, "w": 820, "h": 63 },
+    "titleRuleGap": 2,
+    "titleToContentGap": 24,
+    "contentBottomY": 676,
+    "gutter": 28,
+    "gridSize": 1,
+    "safeArea": { "x": 32, "y": 8, "w": 1216, "h": 696 }
+  },
+  "media": {
+    "defaultFit": "contain",
+    "captionGap": 10,
+    "borderWidthPt": 0.6,
+    "borderColor": "#D4DFDC",
+    "readability": {
+      "wideRatio": 2.4,
+      "minPrimaryDisplayedHeight": 220,
+      "minGridDisplayedHeight": 160,
+      "minFrameUtilization": 0.42
+    }
+  },
+  "decorations": {
+    "enabled": true,
+    "contentMaxShapes": 16,
+    "specialMaxShapes": 24,
+    "cover": { "color": "#0E5849", "size": 305 },
+    "section": { "color": "#0E5849", "size": 404 },
+    "content": { "color": "#0E5849", "size": 8 },
+    "list": { "color": "#0E5849", "size": 10 },
+    "figure": { "color": "#D4DFDC", "size": 8 },
+    "end": { "color": "#0E5849", "size": 305 }
+  }
+}

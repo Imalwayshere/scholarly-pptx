@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "formal-defense-blue",
+  "source": "builtin",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "aspectRatio": "16:9"
+  },
+  "tokens": "tokens.json",
+  "layoutFamily": "builtin-constrained-v1",
+  "defaultColor": "blue",
+  "name": "简约留白",
+  "description": "大面积留白，辅以细线装饰，设有独立目录页和章节导航。",
+  "version": "1.5.4+unbranded",
+  "capabilities": [
+    "formal-defense"
+  ],
+  "colorVariants": {
+    "red": {
+      "label": "红色",
+      "tokens": "tokens-red.json"
+    },
+    "blue": {
+      "label": "蓝色",
+      "tokens": "tokens.json"
+    },
+    "green": {
+      "label": "绿色",
+      "tokens": "tokens-green.json"
+    },
+    "purple": {
+      "label": "紫色",
+      "tokens": "tokens-purple.json"
+    }
+  }
+}
